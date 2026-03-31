@@ -1,0 +1,12 @@
+[project]
+name = "extra-gateway"
+version = "0.1.0"
+description = "HTTP AI Gateway LangChain wrapper (ChatGateway)"
+requires-python = ">=3.11"
+dependencies = [
+    "langchain-core",
+    "requests",
+]
+
+[tool.setuptools]
+py-modules = ["gateway_llm", "gateway_chat"]

@@ -1,0 +1,26 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# IDE
+.idea/
+.cursor/
+
+# 环境变量（包含 API Key 等敏感信息）
+.env
+
+# 练习脚本生成的临时文件
+practice/03_rag/_tmp_rag_mcp_server.py
+practice/06_mcp/*.html
+practice/08_memory/checkpoints/
+/tmp/chat_histories/
+
+# OS
+.DS_Store

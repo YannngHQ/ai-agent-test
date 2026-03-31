@@ -1,0 +1,16 @@
+# 第 9 章练习配套：本地 Redis + MongoDB（Agent 检查点持久化实验用）
+# 启动：docker compose -f practice/08_memory/docker-compose.yml up -d
+# 停止：docker compose -f practice/08_memory/docker-compose.yml down
+
+services:
+  redis:
+    image: redis:latest
+    ports:
+      - "6379:6379"
+    restart: unless-stopped
+
+  mongo:
+    image: mongo:latest
+    ports:
+      - "27017:27017"
+    restart: unless-stopped
